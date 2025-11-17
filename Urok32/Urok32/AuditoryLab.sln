@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35706.149
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuditoryLab", "AuditoryLab\AuditoryLab.csproj", "{9BC7E373-01CD-4501-BED0-D4ABE8CD66CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9BC7E373-01CD-4501-BED0-D4ABE8CD66CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BC7E373-01CD-4501-BED0-D4ABE8CD66CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BC7E373-01CD-4501-BED0-D4ABE8CD66CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BC7E373-01CD-4501-BED0-D4ABE8CD66CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F231D6CB-A603-4E63-BA0B-58945006408E}
+	EndGlobalSection
+EndGlobal
